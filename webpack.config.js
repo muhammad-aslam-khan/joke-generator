@@ -12,10 +12,10 @@ export default {
 	},
 	output: {
 		path: path.resolve(__dirname, "dist"),
-		filename: "[name][contenthash].js",
-		cssFilename: "styles[contenthash].css",
+		filename: "script.js",
+		cssFilename: "styles.css",
 		clean: true,
-		assetModuleFilename: "assets/[name][contenthash][ext]",
+		assetModuleFilename: "assets/[name][ext]",
 	},
 	devtool: false, // "source-map" or false, for production change it to false
 	devServer: {
