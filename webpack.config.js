@@ -6,7 +6,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 export default {
-	mode: "development",
+	mode: "production",
 	entry: {
 		main: "./src/index.js",
 	},
@@ -42,7 +42,7 @@ export default {
 			title: "webpack App",
 			filename: "index.html",
 			template: "src/template.html",
-			// favicon: "src/assets/laughing-emoji.svg",
+			favicon: "src/assets/laughing-emoji.svg",
 		}),
 	],
 };
