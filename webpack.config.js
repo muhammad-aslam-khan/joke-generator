@@ -15,7 +15,7 @@ export default {
 		filename: "[name][contenthash].js",
 		cssFilename: "styles[contenthash].css",
 		clean: true,
-		assetModuleFilename: "asset/[name][contenthash][ext]",
+		assetModuleFilename: "assets/[name][contenthash][ext]",
 	},
 	devtool: false, // "source-map" or false, for production change it to false
 	devServer: {
