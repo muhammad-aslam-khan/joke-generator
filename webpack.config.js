@@ -42,7 +42,7 @@ export default {
 			title: "webpack App",
 			filename: "index.html",
 			template: "src/template.html",
-			favicon: "src/assets/laughing-emoji.svg",
+			// favicon: "src/assets/laughing-emoji.svg",
 		}),
 	],
 };
