@@ -10,15 +10,16 @@ const __dirname = path.dirname(__filename);
 export default {
 	mode: "development",
 	entry: {
-		bundle: "./src/index.js",
+		main: "./src/index.js",
 	},
 	output: {
 		path: path.resolve(__dirname, "dist"),
 		filename: "[name][contenthash].js",
+		cssFilename: "styles[contenthash].css",
 		clean: true,
-		assetModuleFilename: "[name][ext]",
+		assetModuleFilename: "asset/[name][contenthash][ext]",
 	},
-	devtool: "source-map", // for production change it to false
+	devtool: false, // "source-map" or false, for production change it to false
 	devServer: {
 		static: {
 			directory: path.resolve(__dirname, "dist"),
