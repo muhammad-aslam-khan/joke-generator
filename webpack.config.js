@@ -32,10 +32,6 @@ export default {
 	module: {
 		rules: [
 			{
-				test: /\.html$/i, // Detects and resolved the images linked in template.html file.
-				use: ["html-loader"],
-			},
-			{
 				test: /\.(png|svg|jpg|jpeg|gif)$/i,
 				type: "asset/resource",
 			},
@@ -46,6 +42,7 @@ export default {
 			title: "webpack App",
 			filename: "index.html",
 			template: "src/template.html",
+			favicon: "src/assets/laughing-emoji.svg",
 		}),
 	],
 };
