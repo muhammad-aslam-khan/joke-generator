@@ -8,7 +8,7 @@
   \***************************************/
 (module, __unused_webpack_exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "asset/laughing-emoji332a86c2c4ea2f94b166.svg";
+module.exports = __webpack_require__.p + "assets/laughing-emoji332a86c2c4ea2f94b166.svg";
 
 /***/ },
 
