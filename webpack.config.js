@@ -2,8 +2,6 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import HtmlWebpackPlugin from "html-webpack-plugin";
 
-// import { experiments, html } from "webpack";
-
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
@@ -33,6 +31,10 @@ export default {
 	},
 	module: {
 		rules: [
+			{
+				test: /\.html$/i, // Detects and resolved the images linked in template.html file.
+				use: ["html-loader"],
+			},
 			{
 				test: /\.(png|svg|jpg|jpeg|gif)$/i,
 				type: "asset/resource",
